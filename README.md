@@ -11,14 +11,21 @@ Extensão para Firefox que avisa, com um alerta muito difícil de ignorar, quand
 
 A extensão só funciona com o Firefox aberto. Ela não acessa sua conta, não lê a página da loja e não clica em nada por você. O endereço de promoções não é documentado pela Epic e pode mudar.
 
-## Instalar para testar
+## Instalar
 
-Requer Firefox 142 ou mais recente.
+Requer Firefox 142 ou mais recente, no computador.
+
+1. No Firefox, abra a [versão mais recente](https://github.com/Undead-Kennedy/Epic-ADHD-Free-Game-Alert/releases/latest) e clique no arquivo `.xpi`.
+2. Confirme a instalação. Se o arquivo for apenas baixado, arraste-o para a página `about:addons`.
+
+O arquivo é assinado pela Mozilla. Por enquanto, as atualizações são manuais: basta instalar a versão nova por cima.
+
+### Testar a partir do código
 
 1. Abra `about:debugging#/runtime/this-firefox`.
 2. Clique em "Carregar extensão temporária" e escolha o `manifest.json`.
 
-Nesse modo, a extensão some ao fechar o Firefox. A instalação permanente exige assinatura em [addons.mozilla.org](https://addons.mozilla.org/developers/).
+Nesse modo, a extensão some ao fechar o Firefox.
 
 ## Desenvolvimento
 
