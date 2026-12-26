@@ -24,8 +24,12 @@ Nesse modo, a extensão some ao fechar o Firefox. A instalação permanente exig
 
 ```sh
 node --test testes/
-npx web-ext lint --ignore-files testes README.md
-npx web-ext build --ignore-files testes README.md
+npx web-ext lint --ignore-files testes README.md LICENSE
+npx web-ext build --ignore-files testes README.md LICENSE
 ```
 
 Projeto independente, sem vínculo com a Epic Games.
+
+## Licença
+
+[MIT](LICENSE)
