@@ -18,7 +18,7 @@ Requer Firefox 142 ou mais recente, no computador.
 1. No Firefox, abra a [versão mais recente](https://github.com/Undead-Kennedy/Epic-ADHD-Free-Game-Alert/releases/latest) e clique no arquivo `.xpi`.
 2. Confirme a instalação. Se o arquivo for apenas baixado, arraste-o para a página `about:addons`.
 
-O arquivo é assinado pela Mozilla. Por enquanto, as atualizações são manuais: basta instalar a versão nova por cima.
+O arquivo é assinado pela Mozilla. A partir da versão 1.0.1, o Firefox instala as atualizações sozinho. Quem tem a 1.0.0 precisa instalar a versão nova por cima uma vez.
 
 ### Testar a partir do código
 
@@ -31,11 +31,17 @@ Nesse modo, a extensão some ao fechar o Firefox.
 
 ```sh
 node --test testes/
-npx web-ext lint --ignore-files testes README.md LICENSE
-npx web-ext build --ignore-files testes README.md LICENSE
+npx web-ext lint --self-hosted --ignore-files testes README.md LICENSE updates.json
+npx web-ext build --ignore-files testes README.md LICENSE updates.json
 ```
 
 Projeto independente, sem vínculo com a Epic Games.
+
+### Publicar uma versão
+
+1. Aumente `version` no `manifest.json`, gere o pacote e envie para assinatura como autodistribuído.
+2. Crie a release `vX.Y.Z` com o arquivo assinado, chamado `epic-adhd-free-game-alert-X.Y.Z.xpi`.
+3. Só depois, acrescente a versão ao `updates.json`, com o SHA-256 do arquivo assinado. É isso que dispara a atualização.
 
 ## Licença
 

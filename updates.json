@@ -1,0 +1,14 @@
+{
+  "addons": {
+    "alerta-jogos-gratis-epic@extensao.local": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/Undead-Kennedy/Epic-ADHD-Free-Game-Alert/releases/download/v1.0.0/epic-adhd-free-game-alert-1.0.0.xpi",
+          "update_hash": "sha256:07950b0b0f2ba49c2a3df19c1bf3175b61234cc9b60cfc365a1fbb19a92ac4b4",
+          "applications": { "gecko": { "strict_min_version": "142.0" } }
+        }
+      ]
+    }
+  }
+}
