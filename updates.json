@@ -7,6 +7,12 @@
           "update_link": "https://github.com/Undead-Kennedy/Epic-ADHD-Free-Game-Alert/releases/download/v1.0.0/epic-adhd-free-game-alert-1.0.0.xpi",
           "update_hash": "sha256:07950b0b0f2ba49c2a3df19c1bf3175b61234cc9b60cfc365a1fbb19a92ac4b4",
           "applications": { "gecko": { "strict_min_version": "142.0" } }
+        },
+        {
+          "version": "1.0.1",
+          "update_link": "https://github.com/Undead-Kennedy/Epic-ADHD-Free-Game-Alert/releases/download/v1.0.1/epic-adhd-free-game-alert-1.0.1.xpi",
+          "update_hash": "sha256:ed2f643467e8b4adae087952050673446be08565d6281f1739502be5b9e9f5e1",
+          "applications": { "gecko": { "strict_min_version": "142.0" } }
         }
       ]
     }
